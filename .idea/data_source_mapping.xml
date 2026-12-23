@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/src/main/java/uz/pdp/movies/service/MovieService.java" value="7703f104-1dcf-4ee9-bcdf-252749073516" />
+    <file url="file://$PROJECT_DIR$/src/main/java/uz/pdp/seances/service/SeanceService.java" value="7703f104-1dcf-4ee9-bcdf-252749073516" />
+    <file url="file://$PROJECT_DIR$/src/main/java/uz/pdp/tickets/service/TicketService.java" value="7703f104-1dcf-4ee9-bcdf-252749073516" />
+  </component>
+</project>
